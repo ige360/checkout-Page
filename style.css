@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    background: #bfa87e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .checkout-container {
+    display: flex;
+    max-width: 950px;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .checkout-image {
+    width: 45%;
+    position: relative;
+  }
+  
+  .checkout-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .price-tag {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: #fff;
+    background: rgba(0,0,0,0.6);
+    padding: 10px 15px;
+    border-radius: 5px;
+  }
+  
+  .checkout-form {
+    width: 55%;
+    padding: 40px 50px;
+  }
+  
+  .receipt-summary h3,
+  form h3 {
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  
+  .receipt-summary ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .receipt-summary li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    font-size: 15px;
+    color: #444;
+  }
+  
+  .receipt-summary li.total {
+    font-weight: bold;
+    color: #000;
+    padding-top: 10px;
+  }
+  
+  form label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+    margin-top: 15px;
+  }
+
+  form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+    transition: border 0.2s;
+  }
+  
+  form input:focus {
+    border-color: #bfa87e;
+  }
+  
+  .card-details {
+    display: flex;
+    gap: 20px;
+  }
+
+  .card-details > div > input {
+    color: #555;
+  }
+  
+  button {
+    margin-top: 25px;
+    width: 100%;
+    background: #bfa87e;
+    border: none;
+    color: white;
+    padding: 12px 0;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  button:hover {
+    background: #a68f63;
+  }
+  
+  .note {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #888;
+  }
+  
+  @media (max-width: 768px) {
+    .checkout-container {
+      flex-direction: column;
+    }
+    .checkout-image {
+      width: 100%;
+      height: 100vh;
+    }
+    .checkout-form {
+      padding: 25px;
+      width: 100%;
+    }
+  }
+  
